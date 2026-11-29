@@ -1,4 +1,5 @@
-﻿using System.Globalization;
+﻿using System.Diagnostics;
+using System.Globalization;
 
 // Omräkningsfaktor från m/s till km/h (formeln kräver km/h)
 const double MsToKmh = 3.6;
@@ -42,6 +43,8 @@ void CalculateMenu()
 
     // Formeln kräver km/h, så m/s räknas om
     double windSpeedKmh = unit == CalculateMenuOption.M ? windSpeed * MsToKmh : windSpeed;
+    
+    Debugger.Break();
 
     // Beräkna WCT
     double wct = CalculateWct(temperature, windSpeedKmh);
