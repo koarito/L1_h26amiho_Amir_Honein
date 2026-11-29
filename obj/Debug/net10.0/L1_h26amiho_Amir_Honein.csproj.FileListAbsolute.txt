@@ -1,0 +1,14 @@
+/Users/honein/RiderProjects/L1_h26amiho_Amir_Honein/bin/Debug/net10.0/L1_h26amiho_Amir_Honein
+/Users/honein/RiderProjects/L1_h26amiho_Amir_Honein/bin/Debug/net10.0/L1_h26amiho_Amir_Honein.deps.json
+/Users/honein/RiderProjects/L1_h26amiho_Amir_Honein/bin/Debug/net10.0/L1_h26amiho_Amir_Honein.runtimeconfig.json
+/Users/honein/RiderProjects/L1_h26amiho_Amir_Honein/bin/Debug/net10.0/L1_h26amiho_Amir_Honein.dll
+/Users/honein/RiderProjects/L1_h26amiho_Amir_Honein/bin/Debug/net10.0/L1_h26amiho_Amir_Honein.pdb
+/Users/honein/RiderProjects/L1_h26amiho_Amir_Honein/obj/Debug/net10.0/L1_h26amiho_Amir_Honein.GeneratedMSBuildEditorConfig.editorconfig
+/Users/honein/RiderProjects/L1_h26amiho_Amir_Honein/obj/Debug/net10.0/L1_h26amiho_Amir_Honein.AssemblyInfoInputs.cache
+/Users/honein/RiderProjects/L1_h26amiho_Amir_Honein/obj/Debug/net10.0/L1_h26amiho_Amir_Honein.AssemblyInfo.cs
+/Users/honein/RiderProjects/L1_h26amiho_Amir_Honein/obj/Debug/net10.0/L1_h26amiho_Amir_Honein.csproj.CoreCompileInputs.cache
+/Users/honein/RiderProjects/L1_h26amiho_Amir_Honein/obj/Debug/net10.0/L1_h26amiho_Amir_Honein.dll
+/Users/honein/RiderProjects/L1_h26amiho_Amir_Honein/obj/Debug/net10.0/refint/L1_h26amiho_Amir_Honein.dll
+/Users/honein/RiderProjects/L1_h26amiho_Amir_Honein/obj/Debug/net10.0/L1_h26amiho_Amir_Honein.pdb
+/Users/honein/RiderProjects/L1_h26amiho_Amir_Honein/obj/Debug/net10.0/L1_h26amiho_Amir_Honein.genruntimeconfig.cache
+/Users/honein/RiderProjects/L1_h26amiho_Amir_Honein/obj/Debug/net10.0/ref/L1_h26amiho_Amir_Honein.dll
